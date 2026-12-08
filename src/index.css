@@ -143,7 +143,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; letter-spacing: -0.
   .hero-visual .sticker { width: 54px; height: 54px; font-size: 28px; border-radius: 14px; }
 }
 
-/* Phone frame around real screenshots */
+/* Phone frame around the app screens */
 .phone {
   width: min(300px, 78vw); max-width: 100%; aspect-ratio: 340 / 720;
   border-radius: 34px; padding: 9px; background: #1E1A15;
