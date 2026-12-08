@@ -93,6 +93,7 @@ export const privacy: Localized<Privacy> = {
       'We share data only with providers that help us run the app, under contracts that require them to protect it:',
     providers: [
       '**Google Play**: distribution of the app',
+      '**GitHub**: hosting of this website and of the APK download',
       '**{host}**: hosting of our servers and database',
       '**Firebase Crashlytics**: crash reporting',
       '**Expo and Google Firebase**: delivery of push notifications, if you enable reminders',
@@ -164,6 +165,7 @@ export const privacy: Localized<Privacy> = {
       'Nous ne partageons des données qu’avec les prestataires qui nous aident à faire fonctionner l’application, dans le cadre de contrats qui les obligent à les protéger :',
     providers: [
       '**Google Play** : distribution de l’application',
+      '**GitHub** : hébergement de ce site web et du téléchargement de l’APK',
       '**{host}** : hébergement de nos serveurs et de notre base de données',
       '**Firebase Crashlytics** : rapports de plantage',
       '**Expo et Google Firebase** : envoi des notifications push, si vous activez les rappels',

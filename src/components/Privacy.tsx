@@ -1,5 +1,5 @@
 import React from 'react';
-import { DEVELOPER, HOSTING_PROVIDER, LAST_UPDATED, SUPPORT_EMAIL } from '../constants.ts';
+import { DEVELOPER, HOSTING_PROVIDER, PRIVACY_LAST_UPDATED, SUPPORT_EMAIL } from '../constants.ts';
 import { privacy } from '../copy/privacy.ts';
 import { formatDate } from '../formatDate.ts';
 import { useI18n } from '../i18n.tsx';
@@ -25,7 +25,7 @@ export const Privacy: React.FC = () => {
       meta={
         <>
           <span>
-            {t.lastUpdated} <Placeholder>{formatDate(LAST_UPDATED, lang)}</Placeholder>
+            {t.lastUpdated} <Placeholder>{formatDate(PRIVACY_LAST_UPDATED, lang)}</Placeholder>
           </span>
           <span>{t.appliesTo}</span>
         </>

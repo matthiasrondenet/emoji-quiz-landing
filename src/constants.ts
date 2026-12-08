@@ -9,6 +9,7 @@ export const DOWNLOAD_URL =
 // Contact details used across the legal pages. Values written as '[LIKE THIS]' render highlighted.
 export const SUPPORT_EMAIL = 'hello@yasd.io';
 export const LAST_UPDATED = '2026-11-06';
+export const PRIVACY_LAST_UPDATED = '2026-12-08';
 export const HOSTING_PROVIDER = 'Railway';
 
 export const PATHS = {
