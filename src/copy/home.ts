@@ -24,6 +24,7 @@ interface Home {
   heroTitle: [string, string, string];
   lead: string;
   tryFirst: string;
+  downloadNote: string;
   heroAlt: string;
   facts: string[];
   featuresEyebrow: string;
@@ -47,6 +48,7 @@ export const home: Localized<Home> = {
     heroTitle: ['Guess the ', 'flick', ' from the emojis.'],
     lead: 'Four or five emojis, one title. Crack movies, TV shows, songs and books, earn XP, and keep your daily streak burning.',
     tryFirst: 'Try a puzzle first',
+    downloadNote: 'Android only · always the latest version · installed outside Google Play',
     heroAlt: 'Emoji Quiz puzzle screen: lion and crown emojis with letter tiles spelling THE LION',
     facts: ['650+ puzzles', '4 categories', 'New challenge every day', 'Light & dark mode'],
     featuresEyebrow: 'Why people keep playing',
@@ -117,6 +119,10 @@ export const home: Localized<Home> = {
         a: 'Restore your profile with your secret code from the welcome screen. Need a hand? [Contact support](support).',
       },
       {
+        q: 'I installed the APK. Can I switch to Google Play later?',
+        a: 'Yes, but save your secret code first (Profile). The APK and the Google Play version are signed differently, so one cannot update the other: uninstall the APK, install from Google Play, then restore your progress with your secret code.',
+      },
+      {
         q: 'How do I delete my account?',
         a: 'Send us a request by email. [See how account deletion works](deleteAccount).',
       },
@@ -128,6 +134,7 @@ export const home: Localized<Home> = {
     heroTitle: ['Devine le ', 'film', ' grâce aux emojis.'],
     lead: 'Quatre ou cinq emojis, un titre. Résous des énigmes sur les films, séries, chansons et livres, gagne de l’XP et garde ta série quotidienne en feu.',
     tryFirst: 'Tester une énigme d’abord',
+    downloadNote: 'Android uniquement · toujours la dernière version · installée hors Google Play',
     heroAlt: 'Écran d’énigme Emoji Quiz : emojis de lion et de couronne avec des tuiles de lettres formant LE ROI LION',
     facts: ['650+ énigmes', '4 catégories', 'Un nouveau défi chaque jour', 'Mode clair et sombre'],
     featuresEyebrow: 'Pourquoi on y revient',
@@ -196,6 +203,10 @@ export const home: Localized<Home> = {
       {
         q: 'J’ai changé de téléphone et perdu ma progression.',
         a: 'Restaure ton profil avec ton code secret depuis l’écran de bienvenue. Besoin d’aide ? [Contacte l’assistance](support).',
+      },
+      {
+        q: 'J’ai installé l’APK. Je pourrai passer à Google Play ?',
+        a: 'Oui, mais note d’abord ton code secret (Profil). L’APK et la version Google Play sont signées différemment, l’une ne peut pas mettre à jour l’autre : désinstalle l’APK, installe l’app depuis Google Play, puis récupère ta progression avec ton code secret.',
       },
       {
         q: 'Comment supprimer mon compte ?',

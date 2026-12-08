@@ -11,6 +11,7 @@ interface Common {
   support: string;
   getApp: string;
   getItOn: string;
+  apkLabel: string;
   langGroup: string;
   rights: string;
   trademarks: string;
@@ -33,8 +34,9 @@ export const common: Localized<Common> = {
     navFeatures: 'Features',
     navFaq: 'FAQ',
     support: 'Support',
-    getApp: 'Get the app',
-    getItOn: 'Get it on',
+    getApp: 'Download the APK',
+    getItOn: 'Android · APK',
+    apkLabel: 'Download the APK',
     langGroup: 'Language',
     rights: 'All rights reserved.',
     trademarks: 'Movie, TV, music and book titles belong to their owners.',
@@ -55,8 +57,9 @@ export const common: Localized<Common> = {
     navFeatures: 'Fonctionnalités',
     navFaq: 'FAQ',
     support: 'Aide',
-    getApp: 'Obtenir l’app',
-    getItOn: 'Disponible sur',
+    getApp: 'Télécharger l’APK',
+    getItOn: 'Android · APK',
+    apkLabel: 'Télécharger l’APK',
     langGroup: 'Langue',
     rights: 'Tous droits réservés.',
     trademarks: 'Les titres de films, séries, musiques et livres appartiennent à leurs propriétaires.',

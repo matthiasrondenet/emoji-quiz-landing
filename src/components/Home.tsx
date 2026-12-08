@@ -57,6 +57,7 @@ export const Home: React.FC = () => {
                 {t.tryFirst}
               </a>
             </div>
+            <p className="hero-note">{t.downloadNote}</p>
             <ul className="hero-facts">
               {t.facts.map((fact) => (
                 <li key={fact}>{fact}</li>

@@ -1,6 +1,10 @@
 export const DEVELOPER = 'YASD';
 export const BASE = import.meta.env.BASE_URL;
+// Used again once the Play listing exists (Phase 53)
 export const PLAY_URL = 'https://play.google.com/store/apps/details?id=io.yasd.emojiquiz';
+// The app repo's release-apk.yml publishes emoji-quiz.apk as a release asset of this repo.
+export const DOWNLOAD_URL =
+  'https://github.com/matthiasrondenet/emoji-quiz-landing/releases/latest/download/emoji-quiz.apk';
 
 // Contact details used across the legal pages. Values written as '[LIKE THIS]' render highlighted.
 export const SUPPORT_EMAIL = 'hello@yasd.io';

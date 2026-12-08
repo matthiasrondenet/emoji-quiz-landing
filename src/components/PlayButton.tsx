@@ -1,5 +1,5 @@
 import React from 'react';
-import { PLAY_URL } from '../constants.ts';
+import { DOWNLOAD_URL } from '../constants.ts';
 import { common } from '../copy/common.ts';
 import { useI18n } from '../i18n.tsx';
 
@@ -7,20 +7,20 @@ export const PlayButton: React.FC<{ compact?: boolean }> = ({ compact = false })
   const { lang } = useI18n();
   const c = common[lang];
   return compact ? (
-    <a className="btn btn-coral head-cta" href={PLAY_URL} target="_blank" rel="noopener noreferrer">
+    <a className="btn btn-coral head-cta" href={DOWNLOAD_URL}>
       {c.getApp}
     </a>
   ) : (
-    <a className="btn btn-ink play-btn" href={PLAY_URL} target="_blank" rel="noopener noreferrer">
+    <a className="btn btn-ink play-btn" href={DOWNLOAD_URL}>
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path
-          d="M5 3.2v17.6c0 .7.8 1.1 1.4.7l14-8.8c.5-.3.5-1.1 0-1.4l-14-8.8C5.8 2.1 5 2.5 5 3.2z"
+          d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4 3.3 3.3V3zM4 15h2v4h12v-4h2v6H4v-6z"
           fill="currentColor"
         />
       </svg>
       <span>
         <small>{c.getItOn}</small>
-        <b>Google Play</b>
+        <b>{c.apkLabel}</b>
       </span>
     </a>
   );
