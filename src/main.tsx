@@ -4,6 +4,7 @@ import '@fontsource-variable/bricolage-grotesque';
 import '@fontsource-variable/inter';
 import './index.css';
 import './pages.css';
+import './app-screens.css';
 import { DeleteAccount } from './components/DeleteAccount.tsx';
 import { Home } from './components/Home.tsx';
 import { Privacy } from './components/Privacy.tsx';

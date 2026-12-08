@@ -147,7 +147,7 @@ export const home: Localized<Home> = {
       },
       {
         tag: 'Badges et niveaux',
-        title: 'Monte jusqu’à « Version du réalisateur »',
+        title: 'Monte jusqu’à « Réalisateur »',
         text: 'Gagne de l’XP à chaque énigme résolue, monte de niveau et collectionne les badges, de Guerrier de la semaine à Sans faute.',
         alt: 'Écran de résultat : Le Roi Lion résolu, badge Sans faute débloqué',
       },

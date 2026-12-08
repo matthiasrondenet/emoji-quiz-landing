@@ -1,8 +1,9 @@
 import type { Lang } from './copy/types.ts';
 
-// English screenshots live in src/screenshots/<name>.webp. A French version, if present, goes in
-// src/screenshots/fr/<name>.webp and is picked up automatically; otherwise the English one is shown.
-const files: Partial<Record<string, string>> = import.meta.glob<string>('./screenshots/**/*.webp', {
+// The phone screens are drawn in HTML (components/AppScreen.tsx). To use a real screenshot instead,
+// drop it in src/screenshots/<lang>/<name>.webp (for example src/screenshots/fr/home.webp): it
+// replaces the drawn screen for that language only.
+const files: Partial<Record<string, string>> = import.meta.glob<string>('./screenshots/*/*.webp', {
   eager: true,
   import: 'default',
 });
@@ -17,7 +18,5 @@ export type ShotName =
   | 'result'
   | 'streak';
 
-export const shot = (name: ShotName, lang: Lang): string => {
-  const localized = lang === 'en' ? undefined : files[`./screenshots/${lang}/${name}.webp`];
-  return localized ?? files[`./screenshots/${name}.webp`] ?? '';
-};
+export const localizedShot = (name: ShotName, lang: Lang): string | undefined =>
+  files[`./screenshots/${lang}/${name}.webp`];

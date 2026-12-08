@@ -2,8 +2,9 @@ import React from 'react';
 import { common } from '../copy/common.ts';
 import { home } from '../copy/home.ts';
 import { useI18n } from '../i18n.tsx';
-import { shot, type ShotName } from '../shots.ts';
+import type { ShotName } from '../shots.ts';
 import { useDocumentMeta } from '../useDocumentMeta.ts';
+import { AppScreen } from './AppScreen.tsx';
 import { Layout } from './Layout.tsx';
 import { PlayButton } from './PlayButton.tsx';
 import { Quiz } from './Quiz.tsx';
@@ -69,7 +70,7 @@ export const Home: React.FC = () => {
               </span>
             ))}
             <div className="phone tilt">
-              <img src={shot('puzzle', lang)} alt={t.heroAlt} width={340} height={720} />
+              <AppScreen name="puzzle" alt={t.heroAlt} />
             </div>
           </div>
         </div>
@@ -97,14 +98,9 @@ export const Home: React.FC = () => {
                   <h3>{f.title}</h3>
                   <p>{f.text}</p>
                 </div>
-                <img
-                  className="shot"
-                  src={shot(FEATURE_STYLE[i].img, lang)}
-                  alt={f.alt}
-                  loading="lazy"
-                  width={340}
-                  height={720}
-                />
+                <div className="shot">
+                  <AppScreen name={FEATURE_STYLE[i].img} alt={f.alt} />
+                </div>
               </div>
             ))}
           </div>
@@ -141,7 +137,7 @@ export const Home: React.FC = () => {
             {t.screens.map((s, i) => (
               <figure key={s.title}>
                 <div className="phone">
-                  <img src={shot(SCREEN_IMAGES[i], lang)} alt={s.alt} loading="lazy" width={340} height={720} />
+                  <AppScreen name={SCREEN_IMAGES[i]} alt={s.alt} />
                 </div>
                 <figcaption>
                   {s.title}
