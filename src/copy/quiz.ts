@@ -28,9 +28,9 @@ interface QuizCopy {
 
 export const quiz: Localized<QuizCopy> = {
   en: {
-    eyebrow: 'Try one right here',
-    title: 'No download needed for this one.',
-    text: 'Read the emojis, pick the title. In the app you spell it out with letter tiles against the clock, with hints when you’re stuck.',
+    eyebrow: 'Your turn',
+    title: 'Go on, try one. Nothing to install.',
+    text: 'Look at the emojis and pick the right title. The app takes it up a notch: you spell out the answer letter by letter, against the clock. There are hints if you draw a blank, though.',
     solved: (n) => `${n} solved`,
     inARow: (n) => `🔥 ${n} in a row`,
     puzzleOf: (n, total) => `Puzzle ${n} / ${total}`,
@@ -52,9 +52,9 @@ export const quiz: Localized<QuizCopy> = {
     ],
   },
   fr: {
-    eyebrow: 'Essaie-en une ici',
-    title: 'Pas besoin de télécharger pour celle-ci.',
-    text: 'Lis les emojis, choisis le titre. Dans l’app, tu l’épelles avec des tuiles de lettres, contre la montre, avec des indices si tu bloques.',
+    eyebrow: 'À toi de jouer',
+    title: 'Tiens, essaie. Rien à installer.',
+    text: 'Regarde les emojis et choisis le bon titre. Dans l’app, c’est un cran au-dessus : tu écris la réponse lettre par lettre, contre la montre. Mais il y a des indices si tu sèches.',
     solved: (n) => `${n} ${n > 1 ? 'résolues' : 'résolue'}`,
     inARow: (n) => `🔥 ${n} d’affilée`,
     puzzleOf: (n, total) => `Énigme ${n} / ${total}`,
