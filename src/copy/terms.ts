@@ -1,11 +1,11 @@
-import type { Localized } from './types.ts';
+import { DEVELOPER } from '../constants.ts';
+import type { Localized, RichText } from './types.ts';
 
 interface Section {
   id: string;
   title: string;
-  /** Paragraphs and list items use the Rich markup. {developer} is replaced with the publisher name. */
-  paragraphs?: string[];
-  items?: string[];
+  paragraphs?: RichText[];
+  items?: RichText[];
 }
 
 interface Terms {
@@ -30,7 +30,7 @@ export const terms: Localized<Terms> = {
     lastUpdated: 'Last updated:',
     tocLabel: 'On this page',
     intro:
-      'These terms are a contract between you and {developer}. By creating a profile or playing, you accept them.',
+      `These terms are a contract between you and ${DEVELOPER}. By creating a profile or playing, you accept them.`,
     sections: [
       {
         id: 'who',
@@ -59,14 +59,14 @@ export const terms: Localized<Terms> = {
         id: 'content',
         title: 'Puzzle content',
         paragraphs: [
-          'Puzzles refer to films, series, songs, artists and books for trivia only. Those titles belong to their owners, who do not sponsor or endorse Emoji Quiz. The app’s design, code and puzzle selection belong to {developer}.',
+          `Puzzles refer to films, series, songs, artists and books for trivia only. Those titles belong to their owners, who do not sponsor or endorse Emoji Quiz. The app’s design, code and puzzle selection belong to ${DEVELOPER}.`,
         ],
       },
       {
         id: 'end',
         title: 'Ending your profile',
         paragraphs: [
-          'You can [delete your account](deleteAccount) at any time. We may close a profile that seriously or repeatedly breaks these terms. If we stop offering the game, we give at least 30 days’ notice in the app.',
+          ["You can ", { page: "deleteAccount", label: "delete your account" }, " at any time. We may close a profile that seriously or repeatedly breaks these terms. If we stop offering the game, we give at least 30 days’ notice in the app."],
         ],
       },
       {
@@ -88,7 +88,7 @@ export const terms: Localized<Terms> = {
     lastUpdated: 'Dernière mise à jour :',
     tocLabel: 'Sur cette page',
     intro:
-      'Les présentes conditions constituent un contrat entre vous et {developer}. En créant un profil ou en jouant, vous les acceptez.',
+      `Les présentes conditions constituent un contrat entre vous et ${DEVELOPER}. En créant un profil ou en jouant, vous les acceptez.`,
     sections: [
       {
         id: 'who',
@@ -117,14 +117,14 @@ export const terms: Localized<Terms> = {
         id: 'content',
         title: 'Contenu des énigmes',
         paragraphs: [
-          'Les énigmes mentionnent des films, séries, chansons, artistes et livres à titre de culture générale uniquement. Ces titres appartiennent à leurs propriétaires, qui ne parrainent ni ne soutiennent Emoji Quiz. Le design, le code et la sélection d’énigmes de l’application appartiennent à {developer}.',
+          `Les énigmes mentionnent des films, séries, chansons, artistes et livres à titre de culture générale uniquement. Ces titres appartiennent à leurs propriétaires, qui ne parrainent ni ne soutiennent Emoji Quiz. Le design, le code et la sélection d’énigmes de l’application appartiennent à ${DEVELOPER}.`,
         ],
       },
       {
         id: 'end',
         title: 'Fin de votre profil',
         paragraphs: [
-          'Vous pouvez [supprimer votre compte](deleteAccount) à tout moment. Nous pouvons fermer un profil qui enfreint gravement ou de façon répétée ces conditions. Si nous cessons de proposer le jeu, nous vous en informons dans l’application avec un préavis d’au moins 30 jours.',
+          ["Vous pouvez ", { page: "deleteAccount", label: "supprimer votre compte" }, " à tout moment. Nous pouvons fermer un profil qui enfreint gravement ou de façon répétée ces conditions. Si nous cessons de proposer le jeu, nous vous en informons dans l’application avec un préavis d’au moins 30 jours."],
         ],
       },
       {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { DEVELOPER, LAST_UPDATED } from '../constants.ts';
+import { LAST_UPDATED } from '../constants.ts';
 import { terms } from '../copy/terms.ts';
 import { formatDate } from '../formatDate.ts';
 import { useI18n } from '../i18n.tsx';
@@ -7,8 +7,6 @@ import { useDocumentMeta } from '../useDocumentMeta.ts';
 import { DocPage } from './DocPage.tsx';
 import { Placeholder } from './Placeholder.tsx';
 import { Rich } from './Rich.tsx';
-
-const fill = (text: string) => text.replace('{developer}', DEVELOPER);
 
 export const Terms: React.FC = () => {
   const { lang } = useI18n();
@@ -28,20 +26,20 @@ export const Terms: React.FC = () => {
         </span>
       }
     >
-      <p>{fill(t.intro)}</p>
+      <p>{t.intro}</p>
 
       {t.sections.map((section) => (
         <React.Fragment key={section.id}>
           <h2 id={section.id}>{section.title}</h2>
-          {section.paragraphs?.map((p) => (
-            <p key={p}>
-              <Rich text={fill(p)} />
+          {section.paragraphs?.map((p, i) => (
+            <p key={i}>
+              <Rich text={p} />
             </p>
           ))}
           {section.items && (
             <ul>
-              {section.items.map((item) => (
-                <li key={item}>
+              {section.items.map((item, i) => (
+                <li key={i}>
                   <Rich text={item} />
                 </li>
               ))}

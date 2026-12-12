@@ -1,5 +1,5 @@
 import React from 'react';
-import { DEVELOPER, HOSTING_PROVIDER, PRIVACY_LAST_UPDATED, SUPPORT_EMAIL } from '../constants.ts';
+import { DEVELOPER, PRIVACY_LAST_UPDATED, SUPPORT_EMAIL } from '../constants.ts';
 import { privacy } from '../copy/privacy.ts';
 import { formatDate } from '../formatDate.ts';
 import { useI18n } from '../i18n.tsx';
@@ -47,7 +47,7 @@ export const Privacy: React.FC = () => {
 
       <h2 id="who">{t.whoTitle}</h2>
       <p>
-        {t.whoText.replace('{developer}', DEVELOPER)} {t.whoReach} <Placeholder>{SUPPORT_EMAIL}</Placeholder>.
+        {t.whoText} {t.whoReach} <Placeholder>{SUPPORT_EMAIL}</Placeholder>.
       </p>
 
       <h2 id="collect">{t.collectTitle}</h2>
@@ -83,9 +83,9 @@ export const Privacy: React.FC = () => {
       <h2 id="providers">{t.providersTitle}</h2>
       <p>{t.providersIntro}</p>
       <ul>
-        {t.providers.map((item) => (
-          <li key={item}>
-            <Rich text={item.replace('{host}', HOSTING_PROVIDER)} />
+        {t.providers.map((item, i) => (
+          <li key={i}>
+            <Rich text={item} />
           </li>
         ))}
       </ul>
@@ -93,8 +93,8 @@ export const Privacy: React.FC = () => {
 
       <h2 id="retention">{t.retentionTitle}</h2>
       <ul>
-        {t.retention.map((item) => (
-          <li key={item}>
+        {t.retention.map((item, i) => (
+          <li key={i}>
             <Rich text={item} />
           </li>
         ))}

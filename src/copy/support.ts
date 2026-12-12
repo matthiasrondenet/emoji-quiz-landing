@@ -1,10 +1,9 @@
-import type { Localized } from './types.ts';
+import type { Localized, RichText } from './types.ts';
 
 export interface HelpCard {
   tag: string;
   color: string;
-  /** a uses the Rich markup. */
-  items: { q: string; a: string }[];
+  items: { q: string; a: RichText }[];
 }
 
 interface Support {
@@ -66,7 +65,7 @@ export const support: Localized<Support> = {
             q: 'I lost my secret code',
             a: 'We can’t recover a lost code, and it is the only way to restore a profile on a new device. Keep it somewhere safe.',
           },
-          { q: 'Delete my account', a: 'See [how to delete your account](deleteAccount).' },
+          { q: 'Delete my account', a: ["See ", { page: "deleteAccount", label: "how to delete your account" }, "."] },
         ],
       },
     ],
@@ -119,7 +118,7 @@ export const support: Localized<Support> = {
             q: 'J’ai perdu mon code secret',
             a: 'Nous ne pouvons pas récupérer un code perdu, et c’est le seul moyen de restaurer un profil sur un nouvel appareil. Garde-le en lieu sûr.',
           },
-          { q: 'Supprimer mon compte', a: 'Voir [comment supprimer ton compte](deleteAccount).' },
+          { q: 'Supprimer mon compte', a: ["Voir ", { page: "deleteAccount", label: "comment supprimer ton compte" }, "."] },
         ],
       },
     ],

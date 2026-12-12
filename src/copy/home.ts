@@ -1,4 +1,4 @@
-import type { Localized } from './types.ts';
+import type { Localized, RichText } from './types.ts';
 
 interface Feature {
   tag: string;
@@ -15,7 +15,7 @@ interface Screen {
 
 interface Faq {
   q: string;
-  a: string;
+  a: RichText;
 }
 
 interface Home {
@@ -116,7 +116,7 @@ export const home: Localized<Home> = {
       },
       {
         q: 'I got a new phone. Did I lose everything?',
-        a: 'Not if you have your secret code: enter it on the welcome screen and your profile comes right back. Stuck? [Drop us a line](support).',
+        a: ["Not if you have your secret code: enter it on the welcome screen and your profile comes right back. Stuck? ", { page: "support", label: "Drop us a line" }, "."],
       },
       {
         q: 'I installed the APK. Can I switch to Google Play later?',
@@ -124,7 +124,7 @@ export const home: Localized<Home> = {
       },
       {
         q: 'How do I delete my account?',
-        a: 'Just send us an email. [Here’s how it works](deleteAccount).',
+        a: ["Just send us an email. ", { page: "deleteAccount", label: "Here’s how it works" }, "."],
       },
     ],
     cta: 'So, shall we start that streak?',
@@ -202,7 +202,7 @@ export const home: Localized<Home> = {
       },
       {
         q: 'J’ai changé de téléphone, j’ai tout perdu ?',
-        a: 'Pas si tu as ton code secret : saisis-le sur l’écran de bienvenue et tu retrouves ton profil. Tu coinces ? [Écris-nous](support).',
+        a: ["Pas si tu as ton code secret : saisis-le sur l’écran de bienvenue et tu retrouves ton profil. Tu coinces ? ", { page: "support", label: "Écris-nous" }, "."],
       },
       {
         q: 'J’ai installé l’APK. Je pourrai passer à Google Play ?',
@@ -210,7 +210,7 @@ export const home: Localized<Home> = {
       },
       {
         q: 'Comment je supprime mon compte ?',
-        a: 'Il suffit de nous envoyer un e-mail. [On t’explique comment faire](deleteAccount).',
+        a: ["Il suffit de nous envoyer un e-mail. ", { page: "deleteAccount", label: "On t’explique comment faire" }, "."],
       },
     ],
     cta: 'Allez, on commence ta série ?',

@@ -1,4 +1,5 @@
-import type { Localized } from './types.ts';
+import { DEVELOPER, HOSTING_PROVIDER } from '../constants.ts';
+import type { Localized, RichText } from './types.ts';
 
 interface Privacy {
   documentTitle: string;
@@ -15,7 +16,6 @@ interface Privacy {
   glance: { b: string; text: string }[];
   glanceFoot: string;
   whoTitle: string;
-  /** {developer} is replaced with the publisher name. */
   whoText: string;
   whoReach: string;
   collectTitle: string;
@@ -28,13 +28,12 @@ interface Privacy {
   publicText: string;
   providersTitle: string;
   providersIntro: string;
-  /** {host} is replaced with the hosting provider. */
-  providers: string[];
+  providers: RichText[];
   providersOutro: string;
   retentionTitle: string;
-  retention: string[];
+  retention: RichText[];
   rightsTitle: string;
-  rightsText: string;
+  rightsText: RichText;
   childrenTitle: string;
   childrenText: string;
   contactTitle: string;
@@ -70,7 +69,7 @@ export const privacy: Localized<Privacy> = {
     glanceFoot: 'Data is encrypted in transit (HTTPS/TLS).',
     whoTitle: 'Who we are',
     whoText:
-      'Emoji Quiz is published by {developer}. We are the data controller for personal data processed through the app and this website.',
+      `Emoji Quiz is published by ${DEVELOPER}. We are the data controller for personal data processed through the app and this website.`,
     whoReach: 'You can reach us at',
     collectTitle: 'What we collect',
     collectIntro:
@@ -92,21 +91,21 @@ export const privacy: Localized<Privacy> = {
     providersIntro:
       'We share data only with providers that help us run the app, under contracts that require them to protect it:',
     providers: [
-      '**Google Play**: distribution of the app',
-      '**GitHub**: hosting of this website and of the APK download',
-      '**{host}**: hosting of our servers and database',
-      '**Firebase Crashlytics**: crash reporting',
-      '**Expo and Google Firebase**: delivery of push notifications, if you enable reminders',
+      [{ strong: "Google Play" }, ": distribution of the app"],
+      [{ strong: "GitHub" }, ": hosting of this website and of the APK download"],
+      [{ strong: HOSTING_PROVIDER }, ": hosting of our servers and database"],
+      [{ strong: "Firebase Crashlytics" }, ": crash reporting"],
+      [{ strong: "Expo and Google Firebase" }, ": delivery of push notifications, if you enable reminders"],
     ],
     providersOutro: 'We do not sell personal data or share it with advertisers or data brokers.',
     retentionTitle: 'How long we keep data',
     retention: [
-      '**Profile and game data:** while your profile is active, deleted within 30 days after you ask us to delete it',
-      '**Crash reports:** up to 90 days',
+      [{ strong: "Profile and game data:" }, " while your profile is active, deleted within 30 days after you ask us to delete it"],
+      [{ strong: "Crash reports:" }, " up to 90 days"],
     ],
     rightsTitle: 'Your rights',
     rightsText:
-      'Under the GDPR you can access, correct, delete or export your data, object to its use, and withdraw consent at any time. Write to us and we reply within one month. You can also complain to your data protection authority (in France, the CNIL: cnil.fr). To delete your profile, see [Delete your account](deleteAccount).',
+      ["Under the GDPR you can access, correct, delete or export your data, object to its use, and withdraw consent at any time. Write to us and we reply within one month. You can also complain to your data protection authority (in France, the CNIL: cnil.fr). To delete your profile, see ", { page: "deleteAccount", label: "Delete your account" }, "."],
     childrenTitle: 'Children',
     childrenText:
       'Emoji Quiz is not directed at children under 13. In France, players under 15 need a parent’s consent where processing relies on consent.',
@@ -142,7 +141,7 @@ export const privacy: Localized<Privacy> = {
     glanceFoot: 'Les données sont chiffrées pendant leur transmission (HTTPS/TLS).',
     whoTitle: 'Qui sommes-nous',
     whoText:
-      'Emoji Quiz est édité par {developer}. Nous sommes le responsable du traitement des données personnelles traitées via l’application et ce site web.',
+      `Emoji Quiz est édité par ${DEVELOPER}. Nous sommes le responsable du traitement des données personnelles traitées via l’application et ce site web.`,
     whoReach: 'Vous pouvez nous joindre à l’adresse',
     collectTitle: 'Ce que nous collectons',
     collectIntro:
@@ -164,22 +163,22 @@ export const privacy: Localized<Privacy> = {
     providersIntro:
       'Nous ne partageons des données qu’avec les prestataires qui nous aident à faire fonctionner l’application, dans le cadre de contrats qui les obligent à les protéger :',
     providers: [
-      '**Google Play** : distribution de l’application',
-      '**GitHub** : hébergement de ce site web et du téléchargement de l’APK',
-      '**{host}** : hébergement de nos serveurs et de notre base de données',
-      '**Firebase Crashlytics** : rapports de plantage',
-      '**Expo et Google Firebase** : envoi des notifications push, si vous activez les rappels',
+      [{ strong: "Google Play" }, " : distribution de l’application"],
+      [{ strong: "GitHub" }, " : hébergement de ce site web et du téléchargement de l’APK"],
+      [{ strong: HOSTING_PROVIDER }, " : hébergement de nos serveurs et de notre base de données"],
+      [{ strong: "Firebase Crashlytics" }, " : rapports de plantage"],
+      [{ strong: "Expo et Google Firebase" }, " : envoi des notifications push, si vous activez les rappels"],
     ],
     providersOutro:
       'Nous ne vendons pas les données personnelles et ne les partageons ni avec des annonceurs ni avec des courtiers en données.',
     retentionTitle: 'Durée de conservation',
     retention: [
-      '**Profil et données de jeu :** tant que votre profil est actif, puis supprimées dans les 30 jours suivant votre demande de suppression',
-      '**Rapports de plantage :** jusqu’à 90 jours',
+      [{ strong: "Profil et données de jeu :" }, " tant que votre profil est actif, puis supprimées dans les 30 jours suivant votre demande de suppression"],
+      [{ strong: "Rapports de plantage :" }, " jusqu’à 90 jours"],
     ],
     rightsTitle: 'Vos droits',
     rightsText:
-      'Conformément au RGPD, vous pouvez accéder à vos données, les rectifier, les supprimer ou les exporter, vous opposer à leur utilisation et retirer votre consentement à tout moment. Écrivez-nous : nous répondons dans un délai d’un mois. Vous pouvez également introduire une réclamation auprès de votre autorité de protection des données (en France, la CNIL : cnil.fr). Pour supprimer votre profil, consultez [Supprimer votre compte](deleteAccount).',
+      ["Conformément au RGPD, vous pouvez accéder à vos données, les rectifier, les supprimer ou les exporter, vous opposer à leur utilisation et retirer votre consentement à tout moment. Écrivez-nous : nous répondons dans un délai d’un mois. Vous pouvez également introduire une réclamation auprès de votre autorité de protection des données (en France, la CNIL : cnil.fr). Pour supprimer votre profil, consultez ", { page: "deleteAccount", label: "Supprimer votre compte" }, "."],
     childrenTitle: 'Enfants',
     childrenText:
       'Emoji Quiz ne s’adresse pas aux enfants de moins de 13 ans. En France, les joueurs de moins de 15 ans doivent obtenir l’accord d’un parent lorsque le traitement repose sur le consentement.',

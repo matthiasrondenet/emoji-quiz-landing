@@ -32,8 +32,8 @@ export const DeleteAccount: React.FC = () => {
           <div className="eyebrow">{t.step1}</div>
           <h2>{t.step1Title}</h2>
           <ol className="steps doc-steps">
-            {t.step1Items.map((item) => (
-              <li key={item}>
+            {t.step1Items.map((item, i) => (
+              <li key={i}>
                 <span>
                   <Rich text={item} />
                 </span>
@@ -72,8 +72,8 @@ export const DeleteAccount: React.FC = () => {
           <div>
             <h3>{t.keptTitle}</h3>
             <ul>
-              {t.kept.map((item) => (
-                <li key={item}>
+              {t.kept.map((item, i) => (
+                <li key={i}>
                   <Rich text={item} />
                 </li>
               ))}

@@ -1,4 +1,4 @@
-import type { Localized } from './types.ts';
+import type { Localized, RichText } from './types.ts';
 
 interface DeleteAccount {
   documentTitle: string;
@@ -9,8 +9,7 @@ interface DeleteAccount {
   developer: string;
   step1: string;
   step1Title: string;
-  /** Rich markup. */
-  step1Items: string[];
+  step1Items: RichText[];
   step1Note: string;
   step2: string;
   step2Title: string;
@@ -22,8 +21,8 @@ interface DeleteAccount {
   deletedTitle: string;
   deleted: string[];
   keptTitle: string;
-  kept: string[];
-  closing: string;
+  kept: RichText[];
+  closing: RichText;
 }
 
 export const deleteAccount: Localized<DeleteAccount> = {
@@ -37,7 +36,7 @@ export const deleteAccount: Localized<DeleteAccount> = {
     step1: 'Step 1',
     step1Title: 'Find your username',
     step1Items: [
-      'Open Emoji Quiz and tap the **You** tab.',
+      ["Open Emoji Quiz and tap the ", { strong: "You" }, " tab."],
       'Your username is shown at the top of your profile.',
     ],
     step1Note: 'Already uninstalled the app? Use the username you remember, it is all we need.',
@@ -57,12 +56,12 @@ export const deleteAccount: Localized<DeleteAccount> = {
     ],
     keptTitle: 'Kept, and why',
     kept: [
-      '**Anonymous statistics** that no longer identify you',
-      '**Backups**: overwritten within 30 days',
-      '**Crash reports**: expire on their own after 90 days',
+      [{ strong: "Anonymous statistics" }, " that no longer identify you"],
+      [{ strong: "Backups" }, ": overwritten within 30 days"],
+      [{ strong: "Crash reports" }, ": expire on their own after 90 days"],
     ],
     closing:
-      'Deleted progress and coins can’t be restored. Uninstalling the app does not delete your profile. Want to keep your profile but change something? [Contact support](support).',
+      ["Deleted progress and coins can’t be restored. Uninstalling the app does not delete your profile. Want to keep your profile but change something? ", { page: "support", label: "Contact support" }, "."],
   },
   fr: {
     documentTitle: 'Supprimer ton compte — Emoji Quiz',
@@ -75,7 +74,7 @@ export const deleteAccount: Localized<DeleteAccount> = {
     step1: 'Étape 1',
     step1Title: 'Retrouve ton pseudo',
     step1Items: [
-      'Ouvre Emoji Quiz et touche l’onglet **Toi**.',
+      ["Ouvre Emoji Quiz et touche l’onglet ", { strong: "Toi" }, "."],
       'Ton pseudo s’affiche en haut de ton profil.',
     ],
     step1Note: 'Tu as déjà désinstallé l’application ? Utilise le pseudo dont tu te souviens, c’est tout ce qu’il nous faut.',
@@ -96,11 +95,11 @@ export const deleteAccount: Localized<DeleteAccount> = {
     ],
     keptTitle: 'Conservé, et pourquoi',
     kept: [
-      '**Statistiques anonymes** qui ne t’identifient plus',
-      '**Sauvegardes** : écrasées sous 30 jours',
-      '**Rapports de plantage** : expirent d’eux-mêmes après 90 jours',
+      [{ strong: "Statistiques anonymes" }, " qui ne t’identifient plus"],
+      [{ strong: "Sauvegardes" }, " : écrasées sous 30 jours"],
+      [{ strong: "Rapports de plantage" }, " : expirent d’eux-mêmes après 90 jours"],
     ],
     closing:
-      'La progression et les pièces supprimées ne peuvent pas être restaurées. Désinstaller l’application ne supprime pas ton profil. Tu veux garder ton profil mais modifier quelque chose ? [Contacte l’assistance](support).',
+      ["La progression et les pièces supprimées ne peuvent pas être restaurées. Désinstaller l’application ne supprime pas ton profil. Tu veux garder ton profil mais modifier quelque chose ? ", { page: "support", label: "Contacte l’assistance" }, "."],
   },
 };
