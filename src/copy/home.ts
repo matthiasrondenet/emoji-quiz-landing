@@ -25,6 +25,9 @@ interface Home {
   lead: string;
   tryFirst: string;
   downloadNote: string;
+  iosNote: string;
+  installTitle: string;
+  installSteps: string[];
   heroAlt: string;
   facts: string[];
   featuresEyebrow: string;
@@ -48,7 +51,14 @@ export const home: Localized<Home> = {
     heroTitle: ['Can you spot the ', 'flick', ' behind these emojis?'],
     lead: 'A few emojis, and it’s up to you to name the title. A movie, a show, a song, a book… Some jump right out at you, others will drive you up the wall.',
     tryFirst: 'Try before you install',
-    downloadNote: 'For Android · always the latest version · no Google Play needed',
+    downloadNote: 'For Android · latest version · no Google Play needed',
+    iosNote: 'Emoji Quiz is only on Android for now. You can still try a puzzle right here.',
+    installTitle: 'How do I install the APK?',
+    installSteps: [
+      'Download the file on your Android phone.',
+      'Open it. If Android asks, allow your browser to install apps.',
+      'Tap Install, then open Emoji Quiz.',
+    ],
     heroAlt: 'Emoji Quiz puzzle screen: lion and crown emojis with letter tiles spelling THE LION',
     facts: ['650+ puzzles', '4 categories', 'A challenge every day', 'Light & dark mode'],
     featuresEyebrow: 'Why people come back',
@@ -134,7 +144,14 @@ export const home: Localized<Home> = {
     heroTitle: ['Tu reconnais le ', 'film', ' derrière ces emojis ?'],
     lead: 'Quelques emojis, et à toi de trouver le titre. Un film, une série, une chanson, un livre… Certains sautent aux yeux, d’autres vont te rendre fou.',
     tryFirst: 'Essayer avant d’installer',
-    downloadNote: 'Pour Android · toujours à jour au téléchargement · sans passer par Google Play',
+    downloadNote: 'Pour Android · dernière version · sans passer par Google Play',
+    iosNote: 'Emoji Quiz n’existe que sur Android pour l’instant. Tu peux quand même tester une énigme ici.',
+    installTitle: 'Comment installer l’APK ?',
+    installSteps: [
+      'Télécharge le fichier sur ton téléphone Android.',
+      'Ouvre-le. Si Android te le demande, autorise ton navigateur à installer des applications.',
+      'Touche « Installer », puis ouvre Emoji Quiz.',
+    ],
     heroAlt: 'Écran d’énigme Emoji Quiz : emojis de lion et de couronne avec des tuiles de lettres formant LE ROI LION',
     facts: ['650+ énigmes', '4 catégories', 'Un défi tous les jours', 'Mode clair et sombre'],
     featuresEyebrow: 'Pourquoi on y retourne',

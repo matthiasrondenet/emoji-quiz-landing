@@ -6,10 +6,12 @@ interface Common {
   mainNav: string;
   legalNav: string;
   navPlay: string;
+  playShort: string;
   navFeatures: string;
   navFaq: string;
   support: string;
   getApp: string;
+  getAppShort: string;
   getItOn: string;
   apkLabel: string;
   langGroup: string;
@@ -31,10 +33,12 @@ export const common: Localized<Common> = {
     mainNav: 'Main',
     legalNav: 'Legal',
     navPlay: 'Try a puzzle',
+    playShort: 'Play',
     navFeatures: 'Features',
     navFaq: 'FAQ',
     support: 'Support',
     getApp: 'Download the APK',
+    getAppShort: 'Download',
     getItOn: 'Android · APK',
     apkLabel: 'Download the APK',
     langGroup: 'Language',
@@ -54,10 +58,12 @@ export const common: Localized<Common> = {
     mainNav: 'Navigation principale',
     legalNav: 'Informations légales',
     navPlay: 'Tester une énigme',
+    playShort: 'Jouer',
     navFeatures: 'Fonctionnalités',
     navFaq: 'FAQ',
     support: 'Aide',
     getApp: 'Télécharger l’APK',
+    getAppShort: 'Télécharger',
     getItOn: 'Android · APK',
     apkLabel: 'Télécharger l’APK',
     langGroup: 'Langue',

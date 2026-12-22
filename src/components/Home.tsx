@@ -2,6 +2,7 @@ import React from 'react';
 import { common } from '../copy/common.ts';
 import { home } from '../copy/home.ts';
 import { useI18n } from '../i18n.tsx';
+import { isIos } from '../platform.ts';
 import type { ShotName } from '../shots.ts';
 import { useDocumentMeta } from '../useDocumentMeta.ts';
 import { AppScreen } from './AppScreen.tsx';
@@ -53,11 +54,23 @@ export const Home: React.FC = () => {
             <p className="lead">{t.lead}</p>
             <div className="hero-actions">
               <PlayButton />
-              <a className="btn btn-ghost" href="#play">
-                {t.tryFirst}
-              </a>
+              {!isIos && (
+                <a className="btn btn-ghost" href="#play">
+                  {t.tryFirst}
+                </a>
+              )}
             </div>
-            <p className="hero-note">{t.downloadNote}</p>
+            <p className="hero-note">{isIos ? t.iosNote : t.downloadNote}</p>
+            {!isIos && (
+              <details className="install">
+                <summary>{t.installTitle}</summary>
+                <ol>
+                  {t.installSteps.map((step) => (
+                    <li key={step}>{step}</li>
+                  ))}
+                </ol>
+              </details>
+            )}
             <ul className="hero-facts">
               {t.facts.map((fact) => (
                 <li key={fact}>{fact}</li>

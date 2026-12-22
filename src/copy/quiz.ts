@@ -21,6 +21,7 @@ interface QuizCopy {
   nailedIt: string;
   itWas: (answer: string) => string;
   playAgain: string;
+  final: (solved: number, total: number) => string;
   next: string;
   categories: Record<CategoryKey, string>;
   puzzles: Puzzle[];
@@ -38,10 +39,11 @@ export const quiz: Localized<QuizCopy> = {
     nailedIt: 'Nailed it!',
     itWas: (answer) => `It was ${answer}.`,
     playAgain: 'Play again ↺',
+    final: (solved, total) => `${solved} out of ${total}. Hundreds more are waiting in the app.`,
     next: 'Next puzzle →',
     categories: { movie: 'Movie', tv: 'TV', music: 'Music', book: 'Book' },
     puzzles: [
-      { emojis: '🦁👑', category: 'movie', options: ['Madagascar', 'The Lion King', 'Robin Hood', 'Zootopia'], answer: 1 },
+      { emojis: '🦈🏖️', category: 'movie', options: ['Baywatch', 'Jaws', 'The Meg', 'Sharknado'], answer: 1 },
       { emojis: '🚢🧊💔', category: 'movie', options: ['Titanic', 'Frozen', 'Life of Pi', 'The Abyss'], answer: 0 },
       { emojis: '🧽🍍🌊', category: 'tv', options: ['Finding Nemo', 'Moana', 'SpongeBob', 'Aquaman'], answer: 2 },
       { emojis: '👑🎤🎸', category: 'music', options: ['Prince', 'Queen', 'Madonna', 'ABBA'], answer: 1 },
@@ -62,10 +64,11 @@ export const quiz: Localized<QuizCopy> = {
     nailedIt: 'Bien joué !',
     itWas: (answer) => `C’était ${answer}.`,
     playAgain: 'Rejouer ↺',
+    final: (solved, total) => `${solved} sur ${total}. Des centaines d’autres t’attendent dans l’app.`,
     next: 'Énigme suivante →',
     categories: { movie: 'Film', tv: 'Série', music: 'Musique', book: 'Livre' },
     puzzles: [
-      { emojis: '🦁👑', category: 'movie', options: ['Madagascar', 'Le Roi Lion', 'Robin des Bois', 'Zootopie'], answer: 1 },
+      { emojis: '🦈🏖️', category: 'movie', options: ['Alerte à Malibu', 'Les Dents de la mer', 'En eaux troubles', 'Sharknado'], answer: 1 },
       { emojis: '🚢🧊💔', category: 'movie', options: ['Titanic', 'La Reine des neiges', 'L’Odyssée de Pi', 'Abyss'], answer: 0 },
       { emojis: '🧽🍍🌊', category: 'tv', options: ['Le Monde de Nemo', 'Vaiana', 'Bob l’éponge', 'Aquaman'], answer: 2 },
       { emojis: '👑🎤🎸', category: 'music', options: ['Prince', 'Queen', 'Madonna', 'ABBA'], answer: 1 },

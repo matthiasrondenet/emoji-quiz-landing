@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { quiz } from '../copy/quiz.ts';
 import { useI18n } from '../i18n.tsx';
+import { isIos } from '../platform.ts';
+import { PlayButton } from './PlayButton.tsx';
 
 export const Quiz: React.FC = () => {
   const { lang } = useI18n();
@@ -64,7 +66,7 @@ export const Quiz: React.FC = () => {
           <span>{t.puzzleOf(index + 1, t.puzzles.length)}</span>
           <span className="board-cat">{t.categories[puzzle.category]}</span>
         </div>
-        <div className="board-emoji" aria-label={t.emojiClue}>
+        <div className="board-emoji" role="img" aria-label={`${t.emojiClue}: ${puzzle.emojis}`}>
           {puzzle.emojis}
         </div>
         <div className="choices">
@@ -90,6 +92,12 @@ export const Quiz: React.FC = () => {
             </button>
           )}
         </div>
+        {answered && last && (
+          <div className="final">
+            <span>{t.final(solved, t.puzzles.length)}</span>
+            {!isIos && <PlayButton />}
+          </div>
+        )}
       </div>
     </div>
   );

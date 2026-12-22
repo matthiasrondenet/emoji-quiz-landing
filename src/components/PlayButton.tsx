@@ -1,14 +1,24 @@
 import React from 'react';
-import { DOWNLOAD_URL } from '../constants.ts';
+import { DOWNLOAD_URL, PATHS } from '../constants.ts';
 import { common } from '../copy/common.ts';
 import { useI18n } from '../i18n.tsx';
+import { isIos } from '../platform.ts';
 
 export const PlayButton: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   const { lang } = useI18n();
   const c = common[lang];
+  // The APK is useless on iPhone and iPad: send those visitors to the web puzzle.
+  if (isIos) {
+    return (
+      <a className={compact ? 'btn btn-coral head-cta' : 'btn btn-ink'} href={`${PATHS.home}#play`}>
+        {compact ? c.playShort : c.navPlay}
+      </a>
+    );
+  }
   return compact ? (
-    <a className="btn btn-coral head-cta" href={DOWNLOAD_URL}>
-      {c.getApp}
+    <a className="btn btn-coral head-cta" href={DOWNLOAD_URL} aria-label={c.getApp}>
+      <span className="long">{c.getApp}</span>
+      <span className="short">{c.getAppShort}</span>
     </a>
   ) : (
     <a className="btn btn-ink play-btn" href={DOWNLOAD_URL}>

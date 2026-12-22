@@ -11,9 +11,14 @@ npm run build    # type-check + production build into dist/
 npm run lint
 ```
 
-## Before going live
+## Settings
 
-Fill in the placeholders in `src/constants.ts` (they render highlighted in yellow): `SUPPORT_EMAIL`, `POSTAL_ADDRESS`, `LAST_UPDATED`, `CONSUMER_MEDIATOR`, `HOSTING_PROVIDER`. Check `PLAY_URL` once the Play listing exists.
+`src/constants.ts` holds the values shared across pages:
+
+- `SUPPORT_EMAIL` and `HOSTING_PROVIDER`, used on the legal and support pages.
+- `LAST_UPDATED` (terms of use) and `PRIVACY_LAST_UPDATED` (privacy policy). Bump the matching date when a text changes.
+- `DOWNLOAD_URL`, the APK attached to this repository's latest release. It is published by `release-apk.yml` in the app repository.
+- `PLAY_URL`, to check once the Play listing exists.
 
 ## Deployment
 
