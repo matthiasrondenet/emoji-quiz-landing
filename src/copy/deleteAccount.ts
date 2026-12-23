@@ -44,8 +44,8 @@ export const deleteAccount: Localized<DeleteAccount> = {
     step2: 'Option 2',
     step2Title: 'By email',
     step2Text:
-      'Already uninstalled the app? Send us your request with the username you remember. Your profile has no email attached, so the username identifies it.',
-    template: 'Subject: Delete my Emoji Quiz account\nPlease delete my profile and its data.\nUsername: your_username',
+      'Already uninstalled the app? Send us your request with the username you remember. Your profile has no email attached and usernames are not unique: the username helps us find it, so add what sets it apart (avatar, approximate XP or level, roughly when you created it), or your secret code if you noted it.',
+    template: 'Subject: Delete my Emoji Quiz account\nPlease delete my profile and its data.\nUsername: your_username\nAvatar: your_avatar\nXP or level (approximate): …\nCreated around: …\nSecret code (if you noted it): …',
     step2Note:
       'We may ask a question only the profile owner can answer. We confirm by email and finish within 30 days.',
     keepTitle: 'What gets deleted, and what we keep',
@@ -84,8 +84,8 @@ export const deleteAccount: Localized<DeleteAccount> = {
     step2: 'Option 2',
     step2Title: 'Par e-mail',
     step2Text:
-      'Tu as déjà désinstallé l’application ? Envoie-nous ta demande avec le pseudo dont tu te souviens. Ton profil n’est associé à aucune adresse e-mail : c’est le pseudo qui l’identifie.',
-    template: 'Objet : Supprimer mon compte Emoji Quiz\nMerci de supprimer mon profil et ses données.\nPseudo : ton_pseudo',
+      'Tu as déjà désinstallé l’application ? Envoie-nous ta demande avec le pseudo dont tu te souviens. Ton profil n’est associé à aucune adresse e-mail et les pseudos ne sont pas uniques : le pseudo aide à le retrouver, ajoute donc ce qui le distingue (avatar, XP ou niveau approximatif, période de création), ou ton code secret si tu l’as noté.',
+    template: 'Objet : Supprimer mon compte Emoji Quiz\nMerci de supprimer mon profil et ses données.\nPseudo : ton_pseudo\nAvatar : ton_avatar\nXP ou niveau (approximatif) : …\nCréé vers : …\nCode secret (si tu l’as noté) : …',
     step2Note:
       'Nous pouvons te poser une question à laquelle seul le propriétaire du profil sait répondre. Nous confirmons par e-mail et terminons sous 30 jours.',
     keepTitle: 'Ce qui est supprimé, et ce que nous conservons',
