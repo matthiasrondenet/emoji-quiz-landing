@@ -30,6 +30,14 @@ const detectLang = (): Lang => {
   return navigator.language.toLowerCase().startsWith('fr') ? 'fr' : 'en';
 };
 
+// Left in the URL, ?lang= would override a later choice on reload.
+const dropLangParam = () => {
+  const url = new URL(window.location.href);
+  if (!url.searchParams.has('lang')) return;
+  url.searchParams.delete('lang');
+  window.history.replaceState(window.history.state, '', url);
+};
+
 export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [lang, setLangState] = useState<Lang>(detectLang);
 
@@ -39,6 +47,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const setLang = useCallback((next: Lang) => {
     setLangState(next);
+    dropLangParam();
     try {
       localStorage.setItem(STORAGE_KEY, next);
     } catch {
