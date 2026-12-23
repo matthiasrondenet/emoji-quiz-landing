@@ -134,7 +134,7 @@ export const home: Localized<Home> = {
       },
       {
         q: 'How do I delete my account?',
-        a: ["Just send us an email. ", { page: "deleteAccount", label: "Here’s how it works" }, "."],
+        a: ["Delete it from your profile in the app, or email us if you no longer have the app. ", { page: "deleteAccount", label: "Here’s how it works" }, "."],
       },
     ],
     cta: 'So, shall we start that streak?',
@@ -227,7 +227,7 @@ export const home: Localized<Home> = {
       },
       {
         q: 'Comment je supprime mon compte ?',
-        a: ["Il suffit de nous envoyer un e-mail. ", { page: "deleteAccount", label: "On t’explique comment faire" }, "."],
+        a: ["Supprime-le depuis ton profil dans l’application, ou écris-nous si tu ne l’as plus. ", { page: "deleteAccount", label: "On t’explique comment faire" }, "."],
       },
     ],
     cta: 'Allez, on commence ta série ?',

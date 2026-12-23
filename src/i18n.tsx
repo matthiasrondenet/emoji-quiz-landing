@@ -10,13 +10,22 @@ interface I18n {
 
 const I18nContext = createContext<I18n | null>(null);
 
+const isLang = (value: string | null): value is Lang => value === 'en' || value === 'fr';
+
+// ?lang= (sent by the app), then the saved choice, then the browser language:
 // French for any French browser language, English for everything else.
 const detectLang = (): Lang => {
+  const requested = new URLSearchParams(window.location.search).get('lang');
   try {
+    if (isLang(requested)) {
+      localStorage.setItem(STORAGE_KEY, requested);
+      return requested;
+    }
     const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === 'en' || saved === 'fr') return saved;
+    if (isLang(saved)) return saved;
   } catch {
-    // Storage can be blocked; fall through to the browser language.
+    // Storage can be blocked; the parameter still applies to this page.
+    if (isLang(requested)) return requested;
   }
   return navigator.language.toLowerCase().startsWith('fr') ? 'fr' : 'en';
 };

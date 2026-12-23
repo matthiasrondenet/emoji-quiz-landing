@@ -78,8 +78,7 @@ export const privacy: Localized<Privacy> = {
     collected: [
       ['Profile', 'Username, avatar, secret recovery code', 'Create your profile and let you restore it on a new device', 'Contract'],
       ['Game activity', 'Puzzles answered, hints used, XP, level, streak, badges, coins', 'Run the game, award rewards and rank the leaderboards', 'Contract'],
-      ['Notifications', 'Push token, reminder settings', 'Send the daily and streak reminders you turned on', 'Consent'],
-      ['Diagnostics', 'Device model, Android and app version, crash logs', 'Fix bugs, keep the app stable', 'Legitimate interest'],
+      ['Diagnostics', 'Device model, Android and app version, crash logs, random installation identifier', 'Fix bugs, keep the app stable', 'Legitimate interest'],
       ['Technical data', 'IP address', 'Protect the service from abuse (rate limiting)', 'Legitimate interest'],
     ],
     collectOutro:
@@ -95,17 +94,17 @@ export const privacy: Localized<Privacy> = {
       [{ strong: "GitHub" }, ": hosting of this website and of the APK download"],
       [{ strong: HOSTING_PROVIDER }, ": hosting of our servers and database"],
       [{ strong: "Firebase Crashlytics" }, ": crash reporting"],
-      [{ strong: "Expo and Google Firebase" }, ": delivery of push notifications, if you enable reminders"],
     ],
     providersOutro: 'We do not sell personal data or share it with advertisers or data brokers.',
     retentionTitle: 'How long we keep data',
     retention: [
-      [{ strong: "Profile and game data:" }, " while your profile is active, deleted within 30 days after you ask us to delete it"],
+      [{ strong: "Profile and game data:" }, " while your profile is active; erased at once when you delete it in the app, within 30 days when you ask us by email"],
+      [{ strong: "Backups:" }, " overwritten within 30 days"],
       [{ strong: "Crash reports:" }, " up to 90 days"],
     ],
     rightsTitle: 'Your rights',
     rightsText:
-      ["Under the GDPR you can access, correct, delete or export your data, object to its use, and withdraw consent at any time. Write to us and we reply within one month. You can also complain to your data protection authority (in France, the CNIL: cnil.fr). To delete your profile, see ", { page: "deleteAccount", label: "Delete your account" }, "."],
+      ["Under the GDPR you can access, correct, delete or export your data, object to its use, and withdraw consent at any time. You can delete your profile yourself from the app. Write to us and we reply within one month. You can also complain to your data protection authority (in France, the CNIL: cnil.fr). To delete your profile, with or without the app, see ", { page: "deleteAccount", label: "Delete your account" }, "."],
     childrenTitle: 'Children',
     childrenText:
       'Emoji Quiz is not directed at children under 13. In France, players under 15 need a parent’s consent where processing relies on consent.',
@@ -150,8 +149,7 @@ export const privacy: Localized<Privacy> = {
     collected: [
       ['Profil', 'Pseudo, avatar, code secret de récupération', 'Créer votre profil et vous permettre de le restaurer sur un nouvel appareil', 'Contrat'],
       ['Activité de jeu', 'Énigmes résolues, indices utilisés, XP, niveau, série, badges, pièces', 'Faire fonctionner le jeu, attribuer les récompenses et établir les classements', 'Contrat'],
-      ['Notifications', 'Jeton de notification push, réglages des rappels', 'Envoyer les rappels quotidiens et de série que vous avez activés', 'Consentement'],
-      ['Diagnostics', 'Modèle d’appareil, version d’Android et de l’application, journaux de plantage', 'Corriger les bugs et garder l’application stable', 'Intérêt légitime'],
+      ['Diagnostics', 'Modèle d’appareil, version d’Android et de l’application, journaux de plantage, identifiant d’installation aléatoire', 'Corriger les bugs et garder l’application stable', 'Intérêt légitime'],
       ['Données techniques', 'Adresse IP', 'Protéger le service contre les abus (limitation de débit)', 'Intérêt légitime'],
     ],
     collectOutro:
@@ -167,18 +165,18 @@ export const privacy: Localized<Privacy> = {
       [{ strong: "GitHub" }, " : hébergement de ce site web et du téléchargement de l’APK"],
       [{ strong: HOSTING_PROVIDER }, " : hébergement de nos serveurs et de notre base de données"],
       [{ strong: "Firebase Crashlytics" }, " : rapports de plantage"],
-      [{ strong: "Expo et Google Firebase" }, " : envoi des notifications push, si vous activez les rappels"],
     ],
     providersOutro:
       'Nous ne vendons pas les données personnelles et ne les partageons ni avec des annonceurs ni avec des courtiers en données.',
     retentionTitle: 'Durée de conservation',
     retention: [
-      [{ strong: "Profil et données de jeu :" }, " tant que votre profil est actif, puis supprimées dans les 30 jours suivant votre demande de suppression"],
+      [{ strong: "Profil et données de jeu :" }, " tant que votre profil est actif ; effacées immédiatement quand vous le supprimez dans l’application, sous 30 jours quand vous le demandez par e-mail"],
+      [{ strong: "Sauvegardes :" }, " écrasées sous 30 jours"],
       [{ strong: "Rapports de plantage :" }, " jusqu’à 90 jours"],
     ],
     rightsTitle: 'Vos droits',
     rightsText:
-      ["Conformément au RGPD, vous pouvez accéder à vos données, les rectifier, les supprimer ou les exporter, vous opposer à leur utilisation et retirer votre consentement à tout moment. Écrivez-nous : nous répondons dans un délai d’un mois. Vous pouvez également introduire une réclamation auprès de votre autorité de protection des données (en France, la CNIL : cnil.fr). Pour supprimer votre profil, consultez ", { page: "deleteAccount", label: "Supprimer votre compte" }, "."],
+      ["Conformément au RGPD, vous pouvez accéder à vos données, les rectifier, les supprimer ou les exporter, vous opposer à leur utilisation et retirer votre consentement à tout moment. Vous pouvez supprimer vous-même votre profil depuis l’application. Écrivez-nous : nous répondons dans un délai d’un mois. Vous pouvez également introduire une réclamation auprès de votre autorité de protection des données (en France, la CNIL : cnil.fr). Pour supprimer votre profil, avec ou sans l’application, consultez ", { page: "deleteAccount", label: "Supprimer votre compte" }, "."],
     childrenTitle: 'Enfants',
     childrenText:
       'Emoji Quiz ne s’adresse pas aux enfants de moins de 13 ans. En France, les joueurs de moins de 15 ans doivent obtenir l’accord d’un parent lorsque le traitement repose sur le consentement.',
