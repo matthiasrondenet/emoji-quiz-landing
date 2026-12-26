@@ -77,12 +77,12 @@ export const privacy: Localized<Privacy> = {
     tableHead: ['Data', 'Examples', 'Why', 'Legal basis'],
     collected: [
       ['Profile', 'Username, avatar, secret recovery code', 'Create your profile and let you restore it on a new device', 'Contract'],
-      ['Game activity', 'Puzzles answered, hints used, XP, level, streak, badges, coins', 'Run the game, award rewards and rank the leaderboards', 'Contract'],
-      ['Diagnostics', 'Device model, Android and app version, crash logs, random installation identifier', 'Fix bugs, keep the app stable', 'Legitimate interest'],
+      ['Game activity', 'Puzzles answered, answers you type, hints used, XP, level, streak, badges, coins', 'Run the game, award rewards and rank the leaderboards', 'Contract'],
+      ['Diagnostics', 'Device model, Android and app version, crash logs, session start times, random installation identifier', 'Fix bugs, keep the app stable', 'Legitimate interest'],
       ['Technical data', 'IP address', 'Protect the service from abuse (rate limiting)', 'Legitimate interest'],
     ],
     collectOutro:
-      'We do not collect your name, email, precise location, contacts, photos, microphone audio or files.',
+      'We do not collect your real name, email, precise location, contacts, photos, microphone audio or files.',
     publicTitle: 'What other players see',
     publicText:
       'Your username, avatar, level, XP, badges and rank appear on the leaderboards. Nothing else from your profile is shown.',
@@ -148,12 +148,12 @@ export const privacy: Localized<Privacy> = {
     tableHead: ['Données', 'Exemples', 'Pourquoi', 'Base légale'],
     collected: [
       ['Profil', 'Pseudo, avatar, code secret de récupération', 'Créer votre profil et vous permettre de le restaurer sur un nouvel appareil', 'Contrat'],
-      ['Activité de jeu', 'Énigmes résolues, indices utilisés, XP, niveau, série, badges, pièces', 'Faire fonctionner le jeu, attribuer les récompenses et établir les classements', 'Contrat'],
-      ['Diagnostics', 'Modèle d’appareil, version d’Android et de l’application, journaux de plantage, identifiant d’installation aléatoire', 'Corriger les bugs et garder l’application stable', 'Intérêt légitime'],
+      ['Activité de jeu', 'Énigmes résolues, réponses saisies, indices utilisés, XP, niveau, série, badges, pièces', 'Faire fonctionner le jeu, attribuer les récompenses et établir les classements', 'Contrat'],
+      ['Diagnostics', 'Modèle d’appareil, version d’Android et de l’application, journaux de plantage, heures de début de session, identifiant d’installation aléatoire', 'Corriger les bugs et garder l’application stable', 'Intérêt légitime'],
       ['Données techniques', 'Adresse IP', 'Protéger le service contre les abus (limitation de débit)', 'Intérêt légitime'],
     ],
     collectOutro:
-      'Nous ne collectons ni votre nom, ni votre e-mail, ni votre position précise, ni vos contacts, photos, enregistrements du micro ou fichiers.',
+      'Nous ne collectons ni votre nom réel, ni votre e-mail, ni votre position précise, ni vos contacts, photos, enregistrements du micro ou fichiers.',
     publicTitle: 'Ce que voient les autres joueurs',
     publicText:
       'Votre pseudo, votre avatar, votre niveau, votre XP, vos badges et votre rang apparaissent dans les classements. Rien d’autre de votre profil n’est affiché.',
