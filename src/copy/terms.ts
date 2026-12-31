@@ -36,7 +36,7 @@ export const terms: Localized<Terms> = {
         id: 'who',
         title: 'Who can play',
         paragraphs: [
-          'You must be at least 13. If you are under 18, a parent or guardian must agree to these terms for you. Usernames must not impersonate anyone or be offensive.',
+          'You must be at least 13. If you are under 18, a parent or guardian must agree to these terms for you. Usernames are chosen from suggestions made by the game.',
         ],
       },
       {
@@ -94,7 +94,7 @@ export const terms: Localized<Terms> = {
         id: 'who',
         title: 'Qui peut jouer',
         paragraphs: [
-          'Vous devez avoir au moins 13 ans. Si vous avez moins de 18 ans, un parent ou un tuteur légal doit accepter ces conditions en votre nom. Les pseudos ne doivent usurper l’identité de personne ni être offensants.',
+          'Vous devez avoir au moins 13 ans. Si vous avez moins de 18 ans, un parent ou un tuteur légal doit accepter ces conditions en votre nom. Les pseudos sont choisis parmi des propositions du jeu.',
         ],
       },
       {
